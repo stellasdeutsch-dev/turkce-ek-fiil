@@ -127,8 +127,8 @@ h1 b,h2 b,h3 b{font-weight:700}
 .wom-wrap{position:absolute;right:-7%;bottom:0;height:88%;aspect-ratio:321/511;container-type:size}
 .wom-wrap img{position:absolute;inset:0;height:100%!important;width:100%!important;right:auto!important}
 .cardtxt{position:absolute;left:44.5%;top:49%;width:37%;height:21.5%;display:grid;place-items:center;transform:rotate(-1.5deg);color:#1a1a1a;text-align:center;line-height:1.1}
-.cardtxt b{font-size:clamp(11px,3.6vw,19px);font-size:5.5cqw;font-weight:800;display:block}
-.cardtxt small{font-size:clamp(8px,2.2vw,11px);font-size:3.6cqw;color:#666;display:block;margin-top:2px}
+.cardtxt b{font-size:3.3vw;font-weight:800;display:block}
+.cardtxt small{font-size:2.2vw;color:#666;display:block;margin-top:2px}
 .hmeta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:1120px;margin:0 auto;padding:16px 0 18px}
 .hmeta div{border:1.5px dashed #444;border-radius:16px;padding:12px 10px;text-align:center;font-size:12px;color:#b9b9b9;line-height:1.35}
 .hmeta b{display:block;font-size:24px;color:#fff;font-weight:700;line-height:1.1;margin-bottom:2px}
@@ -632,6 +632,111 @@ footer small{color:#7b7b7b}
   *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .gsok .rv{opacity:1;transform:none}
 }
+
+/* ===== Brandmake look ===== */
+:root{
+  --page:#e9e9e8;
+  --diam-p:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='110'%3E%3Cpath d='M55 0L110 55L55 110L0 55Z' fill='none' stroke='%23ffffff' stroke-opacity='.85' stroke-width='1.4'/%3E%3C/svg%3E");
+  --diam-q:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cpath d='M48 0L96 48L48 96L0 48Z' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.5'/%3E%3Cpath d='M48 10L86 48L48 86L10 48Z' fill='none' stroke='%23000000' stroke-opacity='.35' stroke-width='1'/%3E%3C/svg%3E");
+}
+body{background:var(--page) var(--diam-p);color:var(--ink)}
+.panel,.hero,footer{margin-left:max(8px,calc(50% - 620px))!important;margin-right:max(8px,calc(50% - 620px))!important}
+.panel{background:#fbfbfa var(--diam-l)}
+.panel.grey{background:#f4f4f3 var(--diam-l)}
+.panel.dark,.panel.ink{background:#131313 var(--diam-q)}
+.hero{background:#111 var(--diam-q)}
+.sec-h h2{font-weight:300;letter-spacing:.005em;line-height:1.14}
+.sec-h .lead{font-size:15px}
+/* cards like "держите свой бизнес в форме": no plate, photo tile, centered text */
+.fc{background:transparent;padding:0}
+.fc:hover{background:transparent;transform:translateY(-4px)}
+.fc .ph{border-radius:20px;aspect-ratio:16/9;background:#e9e9e9}
+.fc h3{font-size:17px;font-weight:500;margin-top:18px}
+.fc p{font-size:13px;color:#a9a9a9}
+.fc .big b{font-size:21px}
+/* watermark letters like B / M */
+.how .pic .wm{position:absolute;top:8%;font-size:300px;font-weight:700;line-height:1;color:rgba(0,0,0,.045);pointer-events:none}
+.how .pic .wm.l{left:6%}.how .pic .wm.r{right:6%}
+/* frames with corner dots */
+.frames{margin-top:30px;background:#161616 var(--diam-q);border-radius:26px;padding:18px 14px 20px}
+.frames .ptiles{margin-top:0}
+.pt{background:transparent;aspect-ratio:auto;overflow:visible;border-radius:0}
+.pt:hover{transform:translateY(-4px)}
+.fr{position:relative;border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:10px;background:rgba(255,255,255,.03)}
+.fr img{border-radius:6px;aspect-ratio:16/10;height:auto}
+.fr .badge{top:20px;right:20px}
+.d{position:absolute;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.7)}
+.d1{top:5px;left:5px}.d2{top:5px;right:5px}.d3{bottom:5px;left:5px}.d4{bottom:5px;right:5px}
+.pt .lbl{position:static;margin-top:10px}
+/* reviews carousel with gold arrows */
+.rc{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;margin-top:30px}
+.rcv{display:grid;grid-template-columns:1fr;gap:14px;align-items:start;min-width:0}
+.rcard{margin:0;background:#1d1d1d;border-radius:22px;padding:12px;display:grid;gap:12px;justify-items:center;transition:background .2s}
+.rcard:hover{background:#242424}
+.rcard img{width:100%;height:auto;border-radius:14px}
+.rcard .tag{margin:0;font-size:13px;padding:9px 16px}
+.rcard[hidden]{display:none}
+.rca{width:46px;height:46px;border-radius:50%;background:var(--gold);color:#141414;display:grid;place-items:center;transition:background .2s,transform .2s;box-shadow:inset 0 -3px 0 rgba(0,0,0,.14)}
+.rca:hover{background:var(--gold-h);transform:scale(1.06)}
+.rcdots{display:flex;justify-content:center;gap:6px;margin-top:16px}
+.rcdots button{width:22px;height:4px;border-radius:2px;background:#3a3a3a;transition:background .2s}
+.rcdots button:hover{background:#777}
+.rcdots button.on{background:var(--gold)}
+/* floating tiles like "сделал 12 уникальных иконок" */
+.flt{position:relative;height:420px;margin:0 auto;max-width:1040px;overflow:hidden;display:grid;place-items:center;text-align:center}
+.flt h2{position:relative;z-index:2;font-size:clamp(34px,8.4vw,72px);font-weight:300;line-height:1.08}
+.flt h2 .gold{font-weight:700}
+.flt .ft{position:absolute;border-radius:16px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.35);background:#222;animation:fl 6s ease-in-out infinite}
+.flt .ft img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.flt .ft .badge{width:34px;height:34px;top:8px;right:8px}
+.flt .ft .badge .ic{width:16px;height:16px}
+.flt .ft.pp{background:transparent;box-shadow:none;overflow:visible}
+.flt .ft.pp img{object-fit:contain;filter:none}
+.flt .ft.sm{opacity:.55;filter:blur(.4px)}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.f1{width:120px;height:78px;left:2%;top:6%;animation-delay:-1s}
+.f2{width:110px;height:72px;right:3%;top:4%;animation-delay:-3s}
+.f3{width:84px;height:100px;left:4%;bottom:6%;animation-delay:-2s}
+.f4{width:118px;height:76px;right:2%;bottom:8%;animation-delay:-4s}
+.f5{width:70px;height:46px;left:38%;top:3%;animation-delay:-5s}
+.f6{width:76px;height:50px;right:30%;bottom:3%;animation-delay:-2.5s}
+/* thanks block: boxed word with corner dots + whatsapp card */
+.gbx{position:relative;display:inline-block;border:1.5px solid rgba(255,255,255,.3);border-radius:14px;padding:0 .16em;font-weight:600}
+.gbx .d{width:6px;height:6px}
+.arow{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:stretch;margin-top:26px}
+.arow .auth{margin:0}
+.wacard{width:112px;min-height:108px;border-radius:20px;background:var(--gold);color:#141414;display:grid;place-items:center;align-content:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:background .2s,transform .2s;box-shadow:inset 0 -3px 0 rgba(0,0,0,.14)}
+.wacard:hover{background:var(--gold-h);transform:translateY(-3px)}
+.wacard .ic{width:40px;height:40px;stroke-width:1.6}
+/* footer like brandmake */
+footer{background:#121212 var(--diam-q);color:#bdbdbd}
+footer .soc{display:flex;gap:8px}
+footer .soc a{width:40px;height:40px;border-radius:10px;background:var(--gold);color:#141414;display:grid;place-items:center;transition:background .2s,transform .2s}
+footer .soc a:hover{background:var(--gold-h);transform:translateY(-2px)}
+@media (min-width:600px){
+  .rcv{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .flt{height:460px}
+  .f1{width:200px;height:128px;left:4%;top:8%}
+  .f2{width:180px;height:116px;right:5%;top:6%}
+  .f3{width:130px;height:156px;left:7%;bottom:6%}
+  .f4{width:200px;height:128px;right:4%;bottom:10%}
+  .f5{width:120px;height:76px;left:40%;top:2%}
+  .f6{width:130px;height:84px;right:34%;bottom:2%}
+}
+@media (min-width:768px){
+  .panel,.hero,footer{margin-left:max(12px,calc(50% - 620px))!important;margin-right:max(12px,calc(50% - 620px))!important}
+  footer .fr{grid-template-columns:1fr auto auto;gap:24px}
+  .frames{padding:26px}
+}
+@media (min-width:1024px){
+  .rcv{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .flt{height:520px}
+}
+@media (prefers-reduced-motion:reduce){.flt .ft{animation:none}}
+@media (max-width:599px){.rc{grid-template-columns:1fr 1fr;grid-template-areas:"v v" "p n";row-gap:14px}.rcv{grid-area:v}#rcp{grid-area:p;justify-self:end;margin-right:6px}#rcn{grid-area:n;justify-self:start;margin-left:6px}}
+h1 b,h2 b,h3 b{font-weight:600}
+@media (min-width:600px){.cardtxt b{font-size:13px}.cardtxt small{font-size:9px}}
+@media (min-width:1024px){.cardtxt b{font-size:15px}.cardtxt small{font-size:10px}}
 </style>
 <script defer src="assets/gsap-bundle.min.js"></script>
 </head>
@@ -676,6 +781,8 @@ footer small{color:#7b7b7b}
   <symbol id="i-bus" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="14" rx="3"/><path d="M5 10h14M8 17.5V20M16 17.5V20"/><circle cx="8.5" cy="14" r=".9"/><circle cx="15.5" cy="14" r=".9"/></symbol>
   <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18V7M3 13h18v5M21 13a3 3 0 0 0-3-3h-7v3"/><circle cx="7" cy="10.5" r="1.8"/></symbol>
   <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
   <symbol id="i-dash" viewBox="0 0 24 24"><path d="M5 12h14"/><circle cx="5" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></symbol>
 </svg>
 
@@ -826,7 +933,7 @@ footer small{color:#7b7b7b}
         <li class="step rv"><b>Приклей лицо</b><span lang="tr">-ım, -sın, 0, -ız, -sınız, -lar</span><i class="n">4</i></li>
         <li class="step rv"><b>Скажи вслух</b><span>Ударение остаётся на слоге перед окончанием: <i lang="tr">dokTORum</i>.</span><i class="n">5</i></li>
       </ol>
-      <div class="pic rv"><img src="media/man2c.webp" alt="Автор гайда" loading="lazy" width="411" height="1000"></div>
+      <div class="pic rv"><span class="wm l" aria-hidden="true">E</span><span class="wm r" aria-hidden="true">F</span><img src="media/man2c.webp" alt="Автор гайда" loading="lazy" width="411" height="1000"></div>
     </div>
 
     <div class="tblock dark rv" id="tbl">
@@ -885,7 +992,7 @@ footer small{color:#7b7b7b}
       <div class="res" id="ares"></div>
       <button class="btn sm ghost" id="arep" style="margin-top:14px;color:#f2f2f2"><svg class="ic"><use href="#i-replay"/></svg>Собрать заново</button>
     </div>
-    <div class="ptiles" id="ptiles"><figure class="pt rv"><img src="media/bw-cafe.webp" alt="Уличное кафе" loading="lazy" width="415" height="176"><span class="badge"><svg class="ic"><use href="#i-cup"/></svg></span><figcaption class="lbl"><button class="say" data-say="Kafedeyiz." aria-label="Послушать"><svg class="ic"><use href="#i-say"/></svg></button><div><div class="tr" lang="tr"><b>Kafe</b><span class="c">de</span><span class="y">y</span><span class="p">iz</span>.</div><div class="ru">мы в кафе</div></div></figcaption></figure><figure class="pt rv"><img src="media/bw-bus.webp" alt="Салон автобуса" loading="lazy" width="415" height="176"><span class="badge"><svg class="ic"><use href="#i-bus"/></svg></span><figcaption class="lbl"><button class="say" data-say="Otobüsteyim." aria-label="Послушать"><svg class="ic"><use href="#i-say"/></svg></button><div><div class="tr" lang="tr"><b>Otobüs</b><span class="c">te</span><span class="y">y</span><span class="p">im</span>.</div><div class="ru">я в автобусе: после s падеж -te</div></div></figcaption></figure><figure class="pt rv"><img src="media/bw-checkin.webp" alt="Стойка регистрации в отеле" loading="lazy" width="415" height="176"><span class="badge"><svg class="ic"><use href="#i-bed"/></svg></span><figcaption class="lbl"><button class="say" data-say="Oteldeyim." aria-label="Послушать"><svg class="ic"><use href="#i-say"/></svg></button><div><div class="tr" lang="tr"><b>Otel</b><span class="c">de</span><span class="y">y</span><span class="p">im</span>.</div><div class="ru">я в отеле</div></div></figcaption></figure></div>
+    <div class="frames rv"><div class="ptiles" id="ptiles"><figure class="pt"><div class="fr"><i class="d d1"></i><i class="d d2"></i><i class="d d3"></i><i class="d d4"></i><img src="media/bw-cafe.webp" alt="Уличное кафе" loading="lazy" width="415" height="176"><span class="badge"><svg class="ic"><use href="#i-cup"/></svg></span></div><figcaption class="lbl"><button class="say" data-say="Kafedeyiz." aria-label="Послушать"><svg class="ic"><use href="#i-say"/></svg></button><div><div class="tr" lang="tr"><b>Kafe</b><span class="c">de</span><span class="y">y</span><span class="p">iz</span>.</div><div class="ru">мы в кафе</div></div></figcaption></figure><figure class="pt"><div class="fr"><i class="d d1"></i><i class="d d2"></i><i class="d d3"></i><i class="d d4"></i><img src="media/bw-bus.webp" alt="Салон автобуса" loading="lazy" width="415" height="176"><span class="badge"><svg class="ic"><use href="#i-bus"/></svg></span></div><figcaption class="lbl"><button class="say" data-say="Otobüsteyim." aria-label="Послушать"><svg class="ic"><use href="#i-say"/></svg></button><div><div class="tr" lang="tr"><b>Otobüs</b><span class="c">te</span><span class="y">y</span><span class="p">im</span>.</div><div class="ru">я в автобусе: после s падеж -te</div></div></figcaption></figure><figure class="pt"><div class="fr"><i class="d d1"></i><i class="d d2"></i><i class="d d3"></i><i class="d d4"></i><img src="media/bw-checkin.webp" alt="Стойка регистрации в отеле" loading="lazy" width="415" height="176"><span class="badge"><svg class="ic"><use href="#i-bed"/></svg></span></div><figcaption class="lbl"><button class="say" data-say="Oteldeyim." aria-label="Послушать"><svg class="ic"><use href="#i-say"/></svg></button><div><div class="tr" lang="tr"><b>Otel</b><span class="c">de</span><span class="y">y</span><span class="p">im</span>.</div><div class="ru">я в отеле</div></div></figcaption></figure></div></div>
     <div class="exs rv" data-ex style="max-width:760px;margin-left:auto;margin-right:auto">
 {r:okul}{c:da}{y:y}{p:ız}|мы в школе
 {r:iş}{c:te}{y:y}{p:im}|я на работе: после ş падеж звучит как -te
@@ -1081,8 +1188,16 @@ footer small{color:#7b7b7b}
 
 <section class="panel dark" id="itog" data-nav="Итог">
   <div class="wrap">
-    <div class="sec-h rv">
-      <h2>Итог на <b>одном экране</b></h2>
+    <div class="flt" id="flt" aria-hidden="false">
+      <div class="ft f1"><img src="media/bw-doctor.webp" alt="" loading="lazy"><span class="badge"><svg class="ic"><use href="#i-steth"/></svg></span></div>
+      <div class="ft f2"><img src="media/bw-cafe.webp" alt="" loading="lazy"><span class="badge"><svg class="ic"><use href="#i-cup"/></svg></span></div>
+      <div class="ft f3 pp"><img src="media/passport.webp" alt="" loading="lazy"></div>
+      <div class="ft f4"><img src="media/bw-home.webp" alt="" loading="lazy"><span class="badge"><svg class="ic"><use href="#i-house"/></svg></span></div>
+      <div class="ft f5 sm"><img src="media/bw-bus.webp" alt="" loading="lazy"></div>
+      <div class="ft f6 sm"><img src="media/bw-family.webp" alt="" loading="lazy"></div>
+      <h2 class="rv">Итог: <span class="gold">6</span> окончаний<br><b>на одном экране</b></h2>
+    </div>
+    <div class="sec-h rv" style="margin-top:-10px">
       <span class="tag"><svg class="ic"><use href="#i-book"/></svg>Сохрани и проверь себя</span>
     </div>
     <div class="mq rv" aria-hidden="true"><div class="trk"><span><i></i><b lang="tr">-ım -im -um -üm</b><small>я</small></span><span><i></i><b lang="tr">-sın -sin -sun -sün</b><small>ты</small></span><span><i></i><b lang="tr">0</b><small>он, она</small></span><span><i></i><b lang="tr">-ız -iz -uz -üz</b><small>мы</small></span><span><i></i><b lang="tr">-sınız -siniz -sunuz -sünüz</b><small>вы</small></span><span><i></i><b lang="tr">-lar -ler</b><small>они</small></span><span><i></i><b lang="tr">-dır -tır</b><small>в пиджаке</small></span><span><i></i><b lang="tr">-ım -im -um -üm</b><small>я</small></span><span><i></i><b lang="tr">-sın -sin -sun -sün</b><small>ты</small></span><span><i></i><b lang="tr">0</b><small>он, она</small></span><span><i></i><b lang="tr">-ız -iz -uz -üz</b><small>мы</small></span><span><i></i><b lang="tr">-sınız -siniz -sunuz -sünüz</b><small>вы</small></span><span><i></i><b lang="tr">-lar -ler</b><small>они</small></span><span><i></i><b lang="tr">-dır -tır</b><small>в пиджаке</small></span></div></div>
@@ -1174,16 +1289,7 @@ footer small{color:#7b7b7b}
     </div>
 
     <div class="sec-h rv" style="margin-top:56px"><h2 style="font-size:clamp(26px,6.4vw,44px)">Отзывы <b>учеников</b></h2><p class="lead">Скриншоты сообщений. Читать с увеличением можно, я не против.</p></div>
-    <div class="revs">
-      <figure class="rev rv"><img src="media/rv1-c.webp" alt="Отзыв ученицы о турецком на слух" loading="lazy" width="560" height="560"></figure>
-      <figure class="rev rv"><img src="media/rv4.webp" alt="Отзыв: платформа отличная, материал подобран по уровням" loading="lazy" width="560" height="200"></figure>
-      <figure class="rev rv"><img src="media/rv2-c.webp" alt="Отзыв: занимаюсь с репетитором, материалы как дополнение" loading="lazy" width="560" height="560"></figure>
-      <figure class="rev rv"><img src="media/rv5.webp" alt="Отзыв про тренажёры и подготовку к встрече" loading="lazy" width="560" height="200"></figure>
-      <figure class="rev rv"><img src="media/rv10.webp" alt="Отзыв: учу турецкий каждый день" loading="lazy" width="560" height="160"></figure>
-      <figure class="rev rv"><img src="media/rv9.webp" alt="Отзыв: лучший старт в турецкий" loading="lazy" width="560" height="220"></figure>
-      <figure class="rev rv"><img src="media/rv7.webp" alt="Отзыв: материалы распределены по уровням" loading="lazy" width="560" height="260"></figure>
-      <figure class="rev rv"><img src="media/rv3-c.webp" alt="Отзыв: от A0 до C1 с огромной базой" loading="lazy" width="560" height="560"></figure>
-    </div>
+    <div class="rc rv" id="rc"><button class="rca" id="rcp" aria-label="Предыдущие отзывы"><svg class="ic"><use href="#i-left"/></svg></button><div class="rcv" id="rcv"><figure class="rcard"><img src="media/rv1-c.webp" alt="Отзыв ученицы о турецком на слух" loading="lazy" width="560" height="560"><span class="tag"><svg class="ic"><use href="#i-chat"/></svg>Сообщение ученика</span></figure><figure class="rcard"><img src="media/rv4.webp" alt="Отзыв: платформа отличная, материал подобран по уровням" loading="lazy" width="560" height="200"><span class="tag"><svg class="ic"><use href="#i-chat"/></svg>Сообщение ученика</span></figure><figure class="rcard"><img src="media/rv2-c.webp" alt="Отзыв: занимаюсь с репетитором, материалы как дополнение" loading="lazy" width="560" height="560"><span class="tag"><svg class="ic"><use href="#i-chat"/></svg>Сообщение ученика</span></figure><figure class="rcard"><img src="media/rv5.webp" alt="Отзыв про тренажёры и подготовку к встрече" loading="lazy" width="560" height="200"><span class="tag"><svg class="ic"><use href="#i-chat"/></svg>Сообщение ученика</span></figure><figure class="rcard"><img src="media/rv10.webp" alt="Отзыв: учу турецкий каждый день" loading="lazy" width="560" height="160"><span class="tag"><svg class="ic"><use href="#i-chat"/></svg>Сообщение ученика</span></figure><figure class="rcard"><img src="media/rv9.webp" alt="Отзыв: лучший старт в турецкий" loading="lazy" width="560" height="220"><span class="tag"><svg class="ic"><use href="#i-chat"/></svg>Сообщение ученика</span></figure><figure class="rcard"><img src="media/rv7.webp" alt="Отзыв: материалы распределены по уровням" loading="lazy" width="560" height="260"><span class="tag"><svg class="ic"><use href="#i-chat"/></svg>Сообщение ученика</span></figure><figure class="rcard"><img src="media/rv3-c.webp" alt="Отзыв: от A0 до C1 с огромной базой" loading="lazy" width="560" height="560"><span class="tag"><svg class="ic"><use href="#i-chat"/></svg>Сообщение ученика</span></figure></div><button class="rca" id="rcn" aria-label="Следующие отзывы"><svg class="ic"><use href="#i-right"/></svg></button></div><div class="rcdots" id="rcdots"></div>
 
     <div class="sec-h rv" style="margin-top:56px"><h2 style="font-size:clamp(26px,6.4vw,44px)">Как это <b>работает</b></h2></div>
     <ol class="stl wsteps">
@@ -1234,9 +1340,8 @@ footer small{color:#7b7b7b}
 
 <section class="panel dark thanks" id="spasibo">
   <div class="wrap">
-    <h2 class="rv"><span class="gb" lang="tr">Teşekkürler</span><br>за просмотр</h2>
-    <div class="auth rv"><img src="media/author.webp" alt="Автор гайда" width="240" height="240" loading="lazy"><div><b>Разбор сделал я</b><small>автор Alterna Timur</small><p>Есть вопрос по теме или по платформе? Напиши, отвечу сам.</p></div></div>
-    <div class="btns rv"><a class="btn dk" style="background:#f2f2f2;color:#141414" href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Написать в WhatsApp</a></div>
+    <h2 class="rv"><span class="gbx" lang="tr"><i class="d d1"></i><i class="d d2"></i><i class="d d3"></i><i class="d d4"></i>Teşekkürler</span><br>за просмотр</h2>
+    <div class="arow rv"><div class="auth"><img src="media/author.webp" alt="Автор гайда" width="240" height="240" loading="lazy"><div><b>Разбор сделал я</b><small>автор Alterna Timur</small><p>Есть вопрос по теме или по платформе? Напиши, отвечу сам.</p></div></div><a class="wacard" href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a></div>
     <div class="people" aria-hidden="true"><img class="a" src="media/man2c.webp" alt="" loading="lazy" width="411" height="1000"><img class="b" src="media/womanc.webp" alt="" loading="lazy" width="321" height="511"></div>
   </div>
 </section>
@@ -1245,6 +1350,7 @@ footer small{color:#7b7b7b}
   <div class="fr">
     <div><b style="color:#fff">EK-FIIL</b> · аффиксы сказуемости в турецком<br><small>Турецкие примеры проверены дважды. Нашла опечатку? Напиши, исправлю.</small></div>
     <nav class="fl" aria-label="Разделы в подвале"><a href="#chto">Что это</a><a href="#kak">Как образуется</a><a href="#oshibki">Ошибки</a><a href="#praktika">Упражнения</a><a href="#platforma">Платформа</a></nav>
+    <div class="soc"><a href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a><a href="#top" aria-label="Наверх"><svg class="ic"><use href="#i-up"/></svg></a></div>
   </div>
 </footer>
 <button class="totop" id="totop" aria-label="Наверх"><svg class="ic"><use href="#i-up"/></svg></button>
@@ -1456,6 +1562,17 @@ if(AD){
   W.__startTimer=startTimer;
 }
 
+
+/* reviews carousel: pages, no horizontal scroll */
+(function(){var v=$('#rcv');if(!v)return;var cards=$$('.rcard',v),pg=0;
+  function per(){return W.innerWidth>=1024?3:W.innerWidth>=600?2:1}
+  function pages(){return Math.ceil(cards.length/per())}
+  function show(n,anim){var P=pages();pg=(n+P)%P;var k=per();cards.forEach(function(c,i){c.hidden=!(i>=pg*k&&i<pg*k+k)});
+    $('#rcdots').innerHTML=Array.apply(null,Array(P)).map(function(_,i){return '<button aria-label="Страница '+(i+1)+'" class="'+(i===pg?'on':'')+'" data-i="'+i+'"></button>'}).join('');
+    $$('#rcdots button').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i,1)})});
+    if(anim&&G)gsap.from(cards.filter(function(c){return !c.hidden}),{opacity:0,y:16,duration:.4,stagger:.08})}
+  $('#rcp').addEventListener('click',function(){show(pg-1,1)});$('#rcn').addEventListener('click',function(){show(pg+1,1)});
+  var lastPer=per();W.addEventListener('resize',function(){if(per()!==lastPer){lastPer=per();show(0)}});show(0);})();
 /* menu + progress + current section */
 var secs=$$('[data-nav]');
 $('#mlist').innerHTML=secs.map(function(s,i){return '<li><a href="#'+s.id+'" data-id="'+s.id+'"><span>'+(i+1)+'</span>'+s.dataset.nav+'</a></li>'}).join('');
